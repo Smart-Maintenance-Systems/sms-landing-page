@@ -11,6 +11,8 @@ import HowItWorksPage from './pages/HowItWorksPage';
 import FaqPage from './pages/FaqPage';
 import PrivacyPage from './pages/PrivacyPage';
 import TermsPage from './pages/TermsPage';
+import PrivacyV1Page from './pages/PrivacyV1Page';
+import TermsV1Page from './pages/TermsV1Page';
 import ApplyPage from './pages/ApplyPage';
 
 export default function App() {
@@ -28,6 +30,8 @@ export default function App() {
           <Route path="/faq" element={<FaqPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/terms" element={<TermsPage />} />
+          <Route path="/privacy/v1" element={<PrivacyV1Page />} />
+          <Route path="/terms/v1" element={<TermsV1Page />} />
           <Route path="/apply" element={<ApplyPage />} />
           {/* Any unknown path falls back to Home rather than a dead 404 in this SPA skeleton. */}
           <Route path="*" element={<HomePage />} />

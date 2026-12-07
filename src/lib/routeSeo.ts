@@ -171,6 +171,16 @@ export const ROUTE_SEO: Record<string, SeoOptions> = {
       'The plain-English terms for using SMS Workboat: what it is (a tool to build and maintain your SMS) and isn\'t (a guarantee of passing survey), the free trial, your records, data processing, and liability.',
     path: '/terms',
   },
+  '/privacy/v1': {
+    title: 'Privacy notice, version 1 (15 November 2026) - SMS Workboat',
+    description: 'An earlier version of the SMS Workboat privacy notice, kept for reference.',
+    path: '/privacy/v1',
+  },
+  '/terms/v1': {
+    title: 'Terms of service, version 1 (15 November 2026) - SMS Workboat',
+    description: 'An earlier version of the SMS Workboat terms of service, kept for reference.',
+    path: '/terms/v1',
+  },
   '/apply': {
     title: 'Apply to be a Founding Skipper | SMS Workboat',
     description:

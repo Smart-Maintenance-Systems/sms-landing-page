@@ -4,6 +4,12 @@ import { useSeo } from '../lib/seo';
 import { ROUTE_SEO } from '../lib/routeSeo';
 
 /**
+ * Privacy notice, version 2 (7 December 2026), for the open self-serve sign-up (v1.34). Changes from version 1
+ * (kept word for word at /privacy/v1): the sign-up record (legal_consents: versions accepted, time, internet
+ * address) and the two account emails (confirm your email; a warning when someone tries to sign up with your
+ * address). 🟥 When this version changes, the app must record the new version (WORKBOAT_PRIVACY_VERSION).
+ *
+ * Version 1 notes, still true:
  * Privacy notice, version 1 (15 November 2026). Text = GDPR-2 D1 (founder-approved draft 13 Nov 2026), blanks
  * filled per the founder's decisions of 15 Nov (contact info@smsystems.uk; emergency-contact basis "the operator's
  * legitimate interests"; version 1 dated the go-live day). `{build NN}` markers use the "today" wording.
@@ -22,7 +28,7 @@ export default function PrivacyPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="text-sm font-semibold text-brand-primary uppercase tracking-wider">Privacy</p>
         <h1 className="mt-3 text-3xl md:text-4xl font-bold text-text-primary">Privacy notice</h1>
-        <p className="mt-3 text-sm text-text-muted">Version 1 &middot; 15 November 2026</p>
+        <p className="mt-3 text-sm text-text-muted">Version 2 &middot; 7 December 2026 &middot; <Link to="/privacy/v1" className="hover:underline">version 1</Link></p>
 
         <div className="mt-8 space-y-8 text-text-secondary leading-relaxed">
           <p>
@@ -59,6 +65,8 @@ export default function PrivacyPage() {
             <h2 className={h2}>What we hold</h2>
             <ul className="mt-3 list-disc pl-5 space-y-2">
               <li><strong className={strong}>Account:</strong> name, email, password (stored scrambled, never readable), phone and job title if you add them.</li>
+              <li><strong className={strong}>Sign-up record:</strong> when you sign up, that you accepted our terms and this notice, which versions, when, and from which internet address.</li>
+              <li><strong className={strong}>Account emails:</strong> we email you a link to confirm your email address. If someone tries to sign up with your email address, we email you to let you know.</li>
               <li><strong className={strong}>Crew records your operator keeps:</strong> name, role, certificates and their scans, drill and toolbox-talk attendance, familiarisation, signatures you draw or type, photos you take.</li>
               <li><strong className={strong}>Private, only if you choose:</strong> an emergency contact. This is optional. Only you and authorised account owners within your company can see your emergency contact details. You can delete it at any time.</li>
               <li><strong className={strong}>Medical notes are not currently being collected.</strong></li>
@@ -89,6 +97,7 @@ export default function PrivacyPage() {
                 </thead>
                 <tbody className="align-top">
                   <tr className="border-b border-border-subtle"><td className="py-2 pr-3">Your account</td><td className="py-2 pr-3">to give you the service</td><td className="py-2">contract</td></tr>
+                  <tr className="border-b border-border-subtle"><td className="py-2 pr-3">Sign-up record</td><td className="py-2 pr-3">to show what you agreed to, and when</td><td className="py-2">legitimate interests</td></tr>
                   <tr className="border-b border-border-subtle"><td className="py-2 pr-3">Security logs</td><td className="py-2 pr-3">to keep accounts safe</td><td className="py-2">legitimate interests</td></tr>
                   <tr className="border-b border-border-subtle"><td className="py-2 pr-3">Usage counts</td><td className="py-2 pr-3">to fix and improve the product</td><td className="py-2">legitimate interests</td></tr>
                   <tr className="border-b border-border-subtle"><td className="py-2 pr-3">Crew safety records</td><td className="py-2 pr-3">your operator&rsquo;s reasons</td><td className="py-2">your operator decides and tells you</td></tr>
@@ -187,7 +196,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className={h2}>Changes</h2>
             <p className="mt-3">
-              We will tell you in the app before we use your data in a new way. Version 1, 15 November 2026.
+              We will tell you in the app before we use your data in a new way. Version 2, 7 December 2026.
             </p>
           </section>
         </div>

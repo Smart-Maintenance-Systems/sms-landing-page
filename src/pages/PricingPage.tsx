@@ -89,7 +89,7 @@ export default function PricingPage() {
               {FOUNDING_MODE ? (
                 <ApplyCta className="btn-primary justify-center" />
               ) : (
-                <Link to={TRIAL_HREF === '/pricing' ? '#start' : TRIAL_HREF} className="btn-primary justify-center">Start free trial <ChevronRight className="w-4 h-4" /></Link>
+                <a href={TRIAL_HREF} className="btn-primary justify-center">Start free trial <ChevronRight className="w-4 h-4" /></a>
               )}
               {DEMO_ENABLED ? (
                 <a href={DEMO_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary justify-center">Try the demo - no sign-up</a>

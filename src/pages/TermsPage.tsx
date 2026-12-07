@@ -4,6 +4,13 @@ import { useSeo } from '../lib/seo';
 import { ROUTE_SEO } from '../lib/routeSeo';
 
 /**
+ * Terms, version 2 (7 December 2026), for the open self-serve free trial (v1.34). Changes from version 1
+ * (kept word for word at /terms/v1): §2 names the Code it is built around and that the assistant can be wrong;
+ * §3 sign-up and email verification; §4 the founder's trial terms of 7 Dec 2026 (at least a month's notice,
+ * nothing charged unless you choose to subscribe, records not deleted without telling you first). 🟥 When this
+ * version changes, the app must record the new version in legal_consents (WORKBOAT_TERMS_VERSION, auth.service.ts).
+ *
+ * Version 1 notes, still true:
  * Terms, version 1 (15 November 2026). Text = GDPR-2 D2 (founder-approved draft 13 Nov 2026), blanks filled per
  * the founder's decisions of 15 Nov. 🟥 No promise the product does not keep today:
  *  - section 4: no payment wording until a payment provider exists (D2's own instruction);
@@ -24,7 +31,7 @@ export default function TermsPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="text-sm font-semibold text-brand-primary uppercase tracking-wider">Terms</p>
         <h1 className="mt-3 text-3xl md:text-4xl font-bold text-text-primary">Terms of service</h1>
-        <p className="mt-3 text-sm text-text-muted">Version 1 &middot; 15 November 2026</p>
+        <p className="mt-3 text-sm text-text-muted">Version 2 &middot; 7 December 2026 &middot; <Link to="/terms/v1" className="hover:underline">version 1</Link></p>
 
         <div className="mt-8 space-y-8 text-text-secondary leading-relaxed">
           <section>
@@ -42,10 +49,18 @@ export default function TermsPage() {
               SMS Workboat helps you record and check. It <strong className={strong}>does not decide whether you
               comply or pass an examination</strong>. You remain responsible as the operator.
             </p>
+            <ul className="mt-3 list-disc pl-5 space-y-2">
+              <li><strong className={strong}>Which Code:</strong> SMS Workboat is built around the Workboat Code, Edition 3. If your vessel is certified under a different code, its compliance checks do not apply to your vessel.</li>
+              <li><strong className={strong}>The assistant can be wrong:</strong> our assistant, Nova, helps you set up and fill things in, including reading certificate details. It can make mistakes. Check what it suggests or fills in before you rely on it.</li>
+            </ul>
           </section>
 
           <section>
             <h2 className={h2}>3. Your account</h2>
+            <p className="mt-3">
+              Use your own name and an email address you can receive. Until you confirm your email, you can look
+              around and ask the assistant a limited number of questions, but you cannot add a boat or invite crew.
+            </p>
             <p className="mt-3">
               Keep your sign-in safe. You are responsible for what is entered under your account and for who you
               invite. You decide who you give an examiner&rsquo;s link to.
@@ -54,7 +69,12 @@ export default function TermsPage() {
 
           <section>
             <h2 className={h2}>4. Trial and payment</h2>
-            <p className="mt-3">The trial is free. We will tell you before any charge.</p>
+            <ul className="mt-3 list-disc pl-5 space-y-2">
+              <li><strong className={strong}>Free while we finish development.</strong> No card is needed to start.</li>
+              <li><strong className={strong}>At least one month&rsquo;s notice</strong> before paid plans start.</li>
+              <li><strong className={strong}>Nothing is charged unless you choose to subscribe.</strong> You are under no obligation to.</li>
+              <li><strong className={strong}>If you do not subscribe:</strong> before paid plans start, we will tell you exactly what happens to your records. Nothing is deleted without telling you first, and you can always ask for a copy (section 5).</li>
+            </ul>
           </section>
 
           <section>
@@ -133,7 +153,7 @@ export default function TermsPage() {
             <h2 className={h2}>Contact</h2>
             <p className="mt-3">
               Email <span className={strong}>info@smsystems.uk</span>. Smart Maintenance Systems Ltd, Unit 2b
-              Nancegollan Industrial Estate, Helston, TR13 0BN, company number 16459454. Version 1, 15 November
+              Nancegollan Industrial Estate, Helston, TR13 0BN, company number 16459454. Version 2, 7 December
               2026.
             </p>
           </section>
