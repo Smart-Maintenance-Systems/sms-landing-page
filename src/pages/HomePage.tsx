@@ -5,7 +5,7 @@ import {
   Ship, CheckCircle2, FileText, ClipboardCheck, Sparkles, BellRing,
 } from 'lucide-react';
 import Screenshot from '../components/Screenshot';
-import { TRIAL_HREF, DEMO_ENABLED, DEMO_URL, FOUNDING_MODE } from '../config';
+import { TRIAL_HREF, TRIAL_TERMS_SHORT, DEMO_ENABLED, DEMO_URL, FOUNDING_MODE } from '../config';
 import ApplyCta from '../components/ApplyCta';
 import { useSeo } from '../lib/seo';
 import { ROUTE_SEO } from '../lib/routeSeo';
@@ -82,7 +82,7 @@ export default function HomePage() {
                 records in one place for the day the surveyor steps aboard.
               </p>
               <CtaRow className="mt-8" />
-              <p className="mt-4 text-sm text-text-muted">{FOUNDING_MODE ? 'Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price, on your first boat · 10 boats.' : '14-day free trial · no card · £49 a month per boat, everything included.'}</p>
+              <p className="mt-4 text-sm text-text-muted">{FOUNDING_MODE ? 'Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price, on your first boat · 10 boats.' : `${TRIAL_TERMS_SHORT} · £49 a month per boat when paid plans start, everything included.`}</p>
 
               {/* Trust stack - publishable-now facts only. First line names the company in FULL so the
                   triple pun lands (SMS = Safety Management System = Smart Maintenance Systems). */}
@@ -629,7 +629,7 @@ export default function HomePage() {
             ))}
           </div>
           <CtaRow className="mt-10 justify-center" />
-          <p className="mt-4 text-sm text-text-muted">{FOUNDING_MODE ? 'Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price, on your first boat · 10 boats.' : '14-day free trial · no card required.'}</p>
+          <p className="mt-4 text-sm text-text-muted">{FOUNDING_MODE ? 'Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price, on your first boat · 10 boats.' : `${TRIAL_TERMS_SHORT}.`}</p>
           <Link to="/pricing" className="mt-4 inline-block text-sm text-brand-primary hover:text-brand-hover">See what&rsquo;s included &rarr;</Link>
         </div>
       </section>

@@ -7,10 +7,13 @@
 export const DEMO_ENABLED = true;
 export const DEMO_URL = 'https://demo.smsworkboat.co.uk/workboat-demo';
 
-// The trial funnel front-ends the EXISTING product register/activation path (design §5). Until the S1
-// deploy wires that path, "Start free trial" routes to the Pricing page (a real page carrying the price
-// + the 14-day no-card terms) - never a dead link. Swap to the register URL when it deploys.
-export const TRIAL_HREF = '/pricing';
+// Open free trial (founder plan, 2 Dec 2026): "Start free trial" goes straight to the app's self-serve sign-up
+// (v1.34: email verification, Terms/Privacy tick, Nova onboarding). 🟥 Deploy this ONLY after v1.34 is live on
+// app.smsworkboat.co.uk — before that the page does not exist there and this would be a dead link.
+export const TRIAL_HREF = 'https://app.smsworkboat.co.uk/workboat-start-trial';
+// The trial terms, said the same way everywhere (founder plan §1, §4; Terms §4 "The trial is free. We will tell
+// you before any charge."). No day count: free while development finishes, notice before paid plans, opt-in.
+export const TRIAL_TERMS_SHORT = 'Free while we finish development · no card · no obligation to subscribe';
 
 // F3 (Matt, 5 Sept) — a returning user (esp. on desktop) had NO obvious way back IN; Matt could only log in
 // by digging the link out of his activation email. A plain "Log in" link in the nav points straight at the
@@ -27,7 +30,8 @@ export const CONTACT_EMAIL = 'info@smsystems.uk';
 // the star, and a quiet founding strip shows on Home. 🟥 Flag OFF restores today's site byte-identically
 // (launch day = one flip). The £49 launch price + the Product/Offer JSON-LD NEVER change with this flag -
 // the founding deal is an application, not a SKU.
-export const FOUNDING_MODE = true;
+// Founder plan 2 Dec 2026: the limited ten-boat programme is retired in favour of an open free trial.
+export const FOUNDING_MODE = false;
 
 // Pre-filled application email (founder picks 10 by hand; a form is over-engineering per the spec).
 // 🟦 mailto is fragile (needs a configured mail client — founder hit this on Outlook); a lightweight

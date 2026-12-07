@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
 import { Check, ChevronRight, ShieldCheck, FileText, ClipboardCheck, Anchor } from 'lucide-react';
-import { TRIAL_HREF, DEMO_ENABLED, DEMO_URL, FOUNDING_MODE } from '../config';
+import { TRIAL_HREF, TRIAL_TERMS_SHORT, DEMO_ENABLED, DEMO_URL, FOUNDING_MODE } from '../config';
 import { useSeo } from '../lib/seo';
 import { ROUTE_SEO } from '../lib/routeSeo';
 import ApplyCta from '../components/ApplyCta';
 
 /**
  * Pricing (design W-P, FOUNDER-SIGNED 2026-07-12). 🟥 £49 flat per boat, everything included - no tiers,
- * no per-user charges, nothing gated. 14-day no-card trial. The tangible outputs are
+ * no per-user charges, nothing gated. Open free trial while development finishes (founder plan 2 Dec 2026). The tangible outputs are
  * named honestly: self-assessment · download your SMS as PDFs · inspection pack. The parked
  * evidence-archive export is NOT claimed.
  */
@@ -83,7 +83,7 @@ export default function PricingPage() {
               {/* W2 anchor "Less than £1 a day" REMOVED at £49 (£49/30 ≈ £1.63, no longer sub-£1). Founder to choose any replacement value line. */}
               {FOUNDING_MODE
                 ? <p className="mt-1 text-sm text-text-secondary">Founding Skippers: free to test, then a permanent founder’s discount below our public price, on your first boat.</p>
-                : <p className="mt-1 text-sm text-text-secondary">14-day free trial · no card required.</p>}
+                : <p className="mt-1 text-sm text-text-secondary">{TRIAL_TERMS_SHORT}.</p>}
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
               {FOUNDING_MODE ? (
@@ -131,11 +131,15 @@ export default function PricingPage() {
           </div>
         ) : (
           <div id="start" className="mt-14 rounded-2xl border border-border-default bg-surface-2 p-6 md:p-8 text-center">
-            <h2 className="text-xl md:text-2xl font-bold text-text-primary">Start your 14-day free trial</h2>
-            <p className="mt-2 text-text-secondary">Your name, your email, your boat - that&rsquo;s all it takes to begin.</p>
+            <h2 className="text-xl md:text-2xl font-bold text-text-primary">Start your free trial</h2>
+            <p className="mt-2 text-text-secondary">Your name, your email, your boat - that&rsquo;s all it takes to begin. Nova, our assistant, walks you through setting up your boat.</p>
+            <p className="mt-2 text-sm text-text-muted">Free while we finish development. No card. We will tell you well before paid plans start, and you choose whether to subscribe. Your records stay yours either way.</p>
+            <div className="mt-6 flex justify-center">
+              <a href={TRIAL_HREF} className="btn-primary justify-center">Start free trial <ChevronRight className="w-4 h-4" /></a>
+            </div>
             <p className="mt-4 text-sm text-text-muted">
-              The trial sign-up form connects to your account setup when the site goes live. For early access,
-              <a href="mailto:info@smsystems.uk?subject=SMS%20Workboat%20trial" className="text-brand-primary hover:text-brand-hover"> email us</a>.
+              Running a fleet, or want to talk first?
+              <a href="mailto:info@smsystems.uk?subject=SMS%20Workboat%20trial" className="text-brand-primary hover:text-brand-hover"> Email us</a>.
             </p>
           </div>
         )}

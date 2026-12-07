@@ -80,7 +80,7 @@ export const FAQS: Faq[] = [
     q: 'What does it cost?',
     a: FOUNDING_MODE
       ? '£49 a month per boat at launch, everything included - no tiers, no per-user charges, nothing gated behind a “Pro” plan. Right now we run a Founding Skippers programme: 10 boats use SMS Workboat free while we finish it together, then keep a permanent founder’s discount that stays below our public price.'
-      : '£49 a month per boat, everything included - no tiers, no per-user charges, nothing gated behind a “Pro” plan. There is a 14-day free trial and no card is required to start.',
+      : '£49 a month per boat, everything included - no tiers, no per-user charges, nothing gated behind a “Pro” plan. It is free to use while we finish development - no card, and no obligation to subscribe. We will tell you well before paid plans start, and you choose whether to subscribe.',
   },
   {
     q: 'Does it work offline, out on the water?',
@@ -123,7 +123,7 @@ export const ROUTE_SEO: Record<string, SeoOptions> = {
     title: 'The law now requires an SMS. We are the SMS. | SMS Workboat',
     description: FOUNDING_MODE
       ? 'UK law now requires a safety management system on every small commercial workboat (Workboat Code Edition 3). Get your SMS set up in an afternoon, on your phone. £49 a month per boat at launch, everything included. Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price - 10 boats.'
-      : 'UK law now requires a safety management system on every small commercial workboat (Workboat Code Edition 3). Get your SMS set up in an afternoon, on your phone. £49 a month per boat, everything included. 14-day free trial, no card.',
+      : 'UK law now requires a safety management system on every small commercial workboat (Workboat Code Edition 3). Get your SMS set up in an afternoon, on your phone. £49 a month per boat, everything included. Free while we finish development, no card.',
     path: '/',
   },
   '/how-it-works': {
@@ -136,7 +136,7 @@ export const ROUTE_SEO: Record<string, SeoOptions> = {
     title: 'Pricing - £49 a month per boat, everything included | SMS Workboat',
     description: FOUNDING_MODE
       ? '£49 flat per boat per month at launch. No tiers, no per-user charges, nothing gated. Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price - 10 boats. Pre-fills your annual self-assessment from your records for you to check and sign, downloads your whole SMS as PDFs, and pulls your inspection records together when you need them.'
-      : '£49 flat per boat per month. No tiers, no per-user charges, nothing gated. 14-day free trial, no card. Pre-fills your annual self-assessment from your records for you to check and sign, downloads your whole SMS as PDFs, and pulls your inspection records together when you need them.',
+      : '£49 flat per boat per month. No tiers, no per-user charges, nothing gated. Free while we finish development, no card. Pre-fills your annual self-assessment from your records for you to check and sign, downloads your whole SMS as PDFs, and pulls your inspection records together when you need them.',
     path: '/pricing',
     jsonLd: PRODUCT_JSONLD,
   },
