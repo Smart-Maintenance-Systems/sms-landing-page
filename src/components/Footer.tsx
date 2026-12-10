@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Anchor, Mail, ChevronRight } from 'lucide-react';
-import { MAIN_CONTACT, CONTACT_EMAIL, TRIAL_HREF, FOUNDING_MODE } from '../config';
+import { Anchor, Mail, ChevronRight, Linkedin } from 'lucide-react';
+import { MAIN_CONTACT, CONTACT_EMAIL, LINKEDIN_URL, TRIAL_HREF, FOUNDING_MODE } from '../config';
 import ApplyCta from './ApplyCta';
 
 const PRODUCT_LINKS = [
@@ -74,6 +74,11 @@ export default function Footer() {
               <li>
                 <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex items-center gap-1.5 text-sm text-text-secondary hover:text-brand-primary transition-colors">
                   <Mail className="w-3.5 h-3.5" /> {CONTACT_EMAIL}
+                </a>
+              </li>
+              <li>
+                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm text-text-secondary hover:text-brand-primary transition-colors">
+                  <Linkedin className="w-3.5 h-3.5" /> Follow us on LinkedIn
                 </a>
               </li>
             </ul>

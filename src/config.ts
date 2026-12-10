@@ -23,6 +23,8 @@ export const LOGIN_URL = 'https://app.smsworkboat.co.uk/workboat-login';
 // The quiet SMS-Main cross-sell (design §3) - a mailto until the Main site/route exists (no invented page).
 export const MAIN_CONTACT = 'mailto:info@smsystems.uk?subject=SMS%20for%20fleets%20%26%20shore%20operations';
 export const CONTACT_EMAIL = 'info@smsystems.uk';
+// W36 (founder, 10 Dec 2026): the company page on LinkedIn (page name: Smart Maintenance Systems).
+export const LINKEDIN_URL = 'https://www.linkedin.com/company/smart-maintenance-systems/';
 
 // W6 - Founding Skippers pre-launch programme (founder-signed 2026-07-14, spec:
 // GROWTH/FOUNDING-SKIPPERS-PROGRAMME.md). While ON: every trial CTA becomes "Apply to be a Founding
