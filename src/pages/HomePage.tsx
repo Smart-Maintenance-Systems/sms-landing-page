@@ -68,7 +68,7 @@ export default function HomePage() {
                 />
               </motion.div>
               <span className="flex w-fit items-center gap-2 rounded-full border border-border-default bg-surface-1 px-3 py-1 text-xs font-medium text-text-secondary">
-                <Scale className="w-3.5 h-3.5 text-brand-primary" /> Workboat Code Edition 3 · SMS required by 13 December 2026
+                <Scale className="w-3.5 h-3.5 text-brand-primary" /> Workboat Code Edition 3 · SMS required from 13 December 2026
               </span>
               <h1 className="mt-5 text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-text-primary">
                 The law now requires an SMS.{' '}
@@ -77,7 +77,7 @@ export default function HomePage() {
               {/* §W-D honesty-trimmed sub-line, VERBATIM. 🟥 The original's verdict phrasing was dropped - 
                   records wording only (W-695: "keeps its records in one place"), never a pass/fail promise. */}
               <p className="mt-5 text-lg text-text-secondary">
-                Every small commercial workboat must hold a Safety Management System by 13 December 2026 -
+                Every small commercial workboat must hold a Safety Management System from 13 December 2026 -
                 Workboat Code Edition 3, law since 2023. SMS Workboat helps you set yours up and keeps its
                 records in one place for the day the surveyor steps aboard.
               </p>
@@ -135,10 +135,10 @@ export default function HomePage() {
           <div className="max-w-3xl">
             <p className="text-sm font-semibold text-brand-primary uppercase tracking-wider">The honest version</p>
             <h2 className="mt-3 text-3xl md:text-4xl font-bold text-text-primary leading-tight">
-              The deadline is real. The panic isn&rsquo;t.
+              The requirement is real. The panic isn&rsquo;t.
             </h2>
             <p className="mt-5 text-lg text-text-secondary leading-relaxed">
-              Yes, UK law now requires a safety management system on every small commercial workboat, by
+              Yes, UK law now requires a safety management system on every small commercial workboat, from
               13 December 2026. That part&rsquo;s real. But the panic around it (the countdown clocks, the
               scare emails) isn&rsquo;t coming from the law. It&rsquo;s coming from people trying to sell
               you something. Here&rsquo;s the calm truth, straight from the MCA&rsquo;s own guidance, MGN 710:
