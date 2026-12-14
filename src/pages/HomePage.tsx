@@ -72,11 +72,16 @@ export default function HomePage() {
               </span>
               <h1 className="mt-5 text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-text-primary">
                 The law now requires an SMS.{' '}
-                <span className="gradient-text">We are the SMS.</span>
+                <span className="gradient-text">We are SMS.</span>
               </h1>
-              {/* §W-D honesty-trimmed sub-line, VERBATIM. 🟥 The original's verdict phrasing was dropped - 
+              {/* Founder 14 Dec: keep "We are SMS" and land the company name straight after, so the pun reads as
+                  who we are (Smart Maintenance Systems), not a claim that software IS the operator's own SMS. */}
+              <p className="mt-4 text-xl font-semibold text-text-primary">
+                Smart Maintenance Systems. We build the tool; your Safety Management System stays yours.
+              </p>
+              {/* §W-D honesty-trimmed sub-line, VERBATIM. 🟥 The original's verdict phrasing was dropped -
                   records wording only (W-695: "keeps its records in one place"), never a pass/fail promise. */}
-              <p className="mt-5 text-lg text-text-secondary">
+              <p className="mt-4 text-lg text-text-secondary">
                 Every small commercial workboat must hold a Safety Management System from 13 December 2026 -
                 Workboat Code Edition 3, law since 2023. SMS Workboat helps you set yours up and keeps its
                 records in one place for the day the surveyor steps aboard.

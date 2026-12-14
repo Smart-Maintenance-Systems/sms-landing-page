@@ -120,7 +120,7 @@ export const FAQ_JSONLD = {
  */
 export const ROUTE_SEO: Record<string, SeoOptions> = {
   '/': {
-    title: 'The law now requires an SMS. We are the SMS. | SMS Workboat',
+    title: 'The law now requires an SMS. We are SMS. | SMS Workboat',
     description: FOUNDING_MODE
       ? 'UK law now requires a safety management system on every small commercial workboat (Workboat Code Edition 3). Get your SMS set up in an afternoon, on your phone. £49 a month per boat at launch, everything included. Founding Skippers: free while we finish it, then a permanent founder’s discount below our public price - 10 boats.'
       : 'UK law now requires a safety management system on every small commercial workboat (Workboat Code Edition 3). Get your SMS set up in an afternoon, on your phone. £49 a month per boat, everything included. Free while we finish development, no card.',

@@ -5,6 +5,9 @@ import { Menu, X, ChevronRight } from 'lucide-react';
 import { TRIAL_HREF, FOUNDING_MODE, DEMO_ENABLED, DEMO_URL, LOGIN_URL } from '../config';
 import ApplyCta from './ApplyCta';
 
+// M399 — the general enquiry route (the footer email, now one tap from every page).
+const CONTACT_HREF = 'mailto:info@smsystems.uk?subject=Enquiry%20from%20smsworkboat.co.uk';
+
 const NAV_ITEMS = [
   { label: 'How it works', href: '/how-it-works' },
   { label: 'Pricing', href: '/pricing' },
@@ -64,6 +67,13 @@ export default function Navigation() {
                   {item.label}
                 </Link>
               ))}
+              {/* Founder 14 Dec (M399): a plain way to ask a question without starting a trial. */}
+              <a
+                href={CONTACT_HREF}
+                className="px-4 py-2 rounded-lg text-sm font-medium transition-colors text-text-secondary hover:text-text-primary hover:bg-surface-2"
+              >
+                Contact
+              </a>
             </div>
 
             {/* CTA */}
@@ -130,6 +140,12 @@ export default function Navigation() {
                   {item.label}
                 </Link>
               ))}
+              <a
+                href={CONTACT_HREF}
+                className="px-4 py-3 rounded-lg text-base font-medium min-h-[48px] flex items-center text-text-secondary hover:text-text-primary hover:bg-surface-2"
+              >
+                Contact
+              </a>
               <div className="pt-3 border-t border-border-subtle space-y-2">
                 {/* F3 — Log in for returning users */}
                 <a href={LOGIN_URL} className="px-4 py-3 rounded-lg text-base font-medium text-text-secondary hover:text-text-primary hover:bg-surface-2 min-h-[48px] flex items-center justify-center">
